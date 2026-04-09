@@ -1,0 +1,65 @@
+#site {
+    border-radius: 16px;
+    object-fit: cover;
+    width: 100%;
+    height: 300px;
+    object-position: center 35%;
+}
+
+#pao{
+    border-radius: 16px;
+    object-fit: cover;
+    width: 100%;
+    height: 300px;
+    object-position: center 60%;
+}
+
+
+#img {
+    border-radius: 16px;
+    width: 100%;
+    /* Largura total do contêiner */
+    height: 660px;
+    /* Ou qualquer altura definida */
+    object-fit: cover;
+    /* A mágica para não distorcer */
+}
+
+div {
+    box-sizing: border-box;
+    padding: 40px;
+}
+
+#red {
+    color: #E1624F;
+}
+
+#descricao {
+    color: #333333;
+}
+
+h1 {
+    color: #1B1B1B;
+}
+
+footer {
+    text-align: center;
+    padding: 40px 0px;
+}
+
+#conteudo {
+    padding: 40px 0px;
+}
+
+#sobre {
+    padding: 40px 0px;
+}
+
+ul {
+    color: rgb(89, 89, 196);
+
+}
+
+footer img{
+    vertical-align: middle;
+}
